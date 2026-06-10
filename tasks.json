@@ -1,0 +1,57 @@
+[
+  {
+    "Id": 1,
+    "Title": "Loenda paarisarvud",
+    "Topic": "loops",
+    "Difficulty": 1,
+    "Task": "Kirjuta programm, mis väljastab kõik paarisarvud vahemikus 1..100.",
+    "Hint": "Kasuta for-tsüklit ja kontrolli n % 2 == 0.",
+    "OutputExample": "2 4 6 ... 100",
+    "EstimatedTimeMin": 10,
+    "Author": "Mari Maasikas"
+  },
+  {
+    "Id": 2,
+    "Title": "Funktsioon ruudu jaoks",
+    "Topic": "functions",
+    "Difficulty": 1,
+    "Task": "Kirjuta funktsioon, mis võtag argumendiks arvu ja tagastab selle ruudu.",
+    "Hint": "Tagastus: x * x.",
+    "OutputExample": "Input: 5 -> Output: 25",
+    "EstimatedTimeMin": 8,
+    "Author": "Jaan Juurikas"
+  },
+  {
+    "Id": 3,
+    "Title": "Sõnade loendamine",
+    "Topic": "strings",
+    "Difficulty": 2,
+    "Task": "Loe kasutajalt lause ja väljasta, mitu sõna selles on.",
+    "Hint": "Split tühiku järgi ja loenda elemendid.",
+    "OutputExample": "Tere tulemast tundi -> 3",
+    "EstimatedTimeMin": 10,
+    "Author": "Kati Kask"
+  },
+  {
+    "Id": 4,
+    "Title": "Leia error read failist",
+    "Topic": "files",
+    "Difficulty": 3,
+    "Task": "Loe failist read ja väljasta ainult need, mis sisaldavad sõna 'error'.",
+    "Hint": "Get-Content | Where-Object { $_ -match 'error' }",
+    "OutputExample": "error: failed to connect",
+    "EstimatedTimeMin": 15,
+    "Author": "Peeter Pärn"
+  },
+  {
+    "Id": 5,
+    "Title": "Lihtne klass Student",
+    "Topic": "OOP",
+    "Difficulty": 3,
+    "Task": "Loo klass Student omadustega Name ja Age ning meetod Describe().",
+    "Hint": "Describe tagastab stringi: 'Student: Name, Age'.",
+    "OutputExample": "Student: Marko, 17",
+    "EstimatedTimeMin": 20,
+    "Author": "Laura Lepp"
+  }
+]
